@@ -59,7 +59,7 @@ src/
   App.tsx                  ← stages: opening → profile select → home; overlays
   components/
     OpeningSequence        ← black → studio card → KARTHIK → THE SERIES → portrait → ▶ PLAY
-    ProfileSelector        ← "Who's watching?" (changes section order only)
+    ProfileSelector        ← "Who's watching?" (switches between audience-specific cuts)
     Navbar                 ← hide-on-scroll nav, profile switcher, mobile menu
     Hero                   ← billboard: parallax portrait, particles, light streaks, floating chips
     PlayIntro              ← ▶ Play Intro: zoom into portrait → highlight reel (pause, ← →, tap zones)
@@ -68,7 +68,7 @@ src/
     Seasons / EpisodeCard  ← My Journey as seasons and episodes
     Originals / ProjectCard← pinned horizontal sequence on desktop, swipe rail on touch
     ProjectModal           ← full-screen project overlay with a shared-element transition
-    TopPicks               ← Top 10-style row
+    TopPicks               ← numbered highlight rail
     Skills                 ← skill genres; each card shows where the skill appears
     Achievements           ← award-poster cards + certification rail
     ResumeViewer/ResumeModal ← designed resume sheet, PDF viewer, download

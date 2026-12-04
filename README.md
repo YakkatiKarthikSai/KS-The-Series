@@ -3,6 +3,8 @@
 A cinematic, streaming-inspired portfolio for **Karthik Sai**: Software Developer and Cybersecurity Enthusiast.
 Every section is an episode, every project is an Original, and the whole site plays like a series.
 
+**Live site:** [ks-series.vercel.app](https://ks-series.vercel.app/)
+
 > A personal portfolio with a fictional streaming-platform look. It is not affiliated with Netflix or any other streaming service and uses none of their logos.
 
 ## Run it locally
